@@ -1,1 +1,3 @@
 const fname="Virat"
+const 1name="Kohli"
+const runs=100
